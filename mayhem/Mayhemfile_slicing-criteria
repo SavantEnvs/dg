@@ -1,0 +1,9 @@
+project: savantenvs/dg
+target: slicing-criteria
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/slicing-criteria/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_criteria
+    libfuzzer: true
+    timeout: 10

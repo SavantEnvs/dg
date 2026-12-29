@@ -1,0 +1,3 @@
+# build directories written by mayhem/build.sh (they must not survive `git clean -ffdX`'s absence)
+/build-fuzz/
+/build-test/

@@ -1,0 +1,9 @@
+project: savantenvs/dg
+target: numbers-set1
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/numbers-set1/testsuite
+cmds:
+  - cmd: /mayhem/numbers-set1
+    libfuzzer: true
+    timeout: 10

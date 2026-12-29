@@ -1,0 +1,9 @@
+project: savantenvs/dg
+target: llvm-slicer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/llvm-slicer/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_slicer
+    libfuzzer: true
+    timeout: 30
